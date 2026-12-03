@@ -46,7 +46,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-st.title("🌿 FutureSecure AI - Sabke Liye Self Study App")
+st.title("🌿 FutureSecure AI - Self Study App")
 if "user" not in st.session_state: st.session_state.user = None
 if not st.session_state.user:
     t1,t2 = st.tabs(["Login","Register"])
